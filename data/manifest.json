@@ -1,8 +1,8 @@
 {
   "schema": "duroply.manifest.v1",
   "latest": "data/snapshot.json.gz",
-  "latestArchive": "data/history/2026-12-03T04-06-00Z.json.gz",
-  "generatedAt": "2026-12-03T04:06:00.072Z",
+  "latestArchive": "data/history/2026-12-03T04-07-06Z.json.gz",
+  "generatedAt": "2026-12-03T04:07:06.538Z",
   "generatedBy": "admin",
   "rowCounts": {
     "sales": 52737,
@@ -11,13 +11,13 @@
     "tod_master": 26,
     "customer_master": 1964
   },
-  "sizeBytes": 5985875,
-  "rawBytes": 114289853,
+  "sizeBytes": 5985903,
+  "rawBytes": 114289890,
   "compressed": true,
   "history": [
     {
-      "path": "data/history/2026-12-03T04-06-00Z.json.gz",
-      "generatedAt": "2026-12-03T04:06:00.072Z",
+      "path": "data/history/2026-12-03T04-07-06Z.json.gz",
+      "generatedAt": "2026-12-03T04:07:06.538Z",
       "generatedBy": "admin",
       "rowCounts": {
         "sales": 52737,
@@ -26,8 +26,8 @@
         "tod_master": 26,
         "customer_master": 1964
       },
-      "sizeBytes": 5985875,
-      "rawBytes": 114289853,
+      "sizeBytes": 5985903,
+      "rawBytes": 114289890,
       "compressed": true
     },
     {
