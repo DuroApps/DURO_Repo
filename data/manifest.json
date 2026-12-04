@@ -1,20 +1,35 @@
 {
   "schema": "duroply.manifest.v1",
   "latest": "data/snapshot.json.gz",
-  "latestArchive": "data/history/2026-12-04T02-15-14Z.json.gz",
-  "generatedAt": "2026-12-04T02:15:14.878Z",
+  "latestArchive": "data/history/2026-12-04T04-00-44Z.json.gz",
+  "generatedAt": "2026-12-04T04:00:44.842Z",
   "generatedBy": "admin",
   "rowCounts": {
-    "sales": 52737,
-    "collections": 7087,
+    "sales": 52955,
+    "collections": 7104,
     "opening_balance": 887,
     "tod_master": 26,
     "customer_master": 1964
   },
-  "sizeBytes": 5992507,
-  "rawBytes": 117032238,
+  "sizeBytes": 6011069,
+  "rawBytes": 114748369,
   "compressed": true,
   "history": [
+    {
+      "path": "data/history/2026-12-04T04-00-44Z.json.gz",
+      "generatedAt": "2026-12-04T04:00:44.842Z",
+      "generatedBy": "admin",
+      "rowCounts": {
+        "sales": 52955,
+        "collections": 7104,
+        "opening_balance": 887,
+        "tod_master": 26,
+        "customer_master": 1964
+      },
+      "sizeBytes": 6011069,
+      "rawBytes": 114748369,
+      "compressed": true
+    },
     {
       "path": "data/history/2026-12-04T02-15-14Z.json.gz",
       "generatedAt": "2026-12-04T02:15:14.878Z",
@@ -898,21 +913,6 @@
       },
       "sizeBytes": 5048974,
       "rawBytes": 98758176,
-      "compressed": true
-    },
-    {
-      "path": "data/history/2026-10-22T03-57-49Z.json.gz",
-      "generatedAt": "2026-10-22T03:57:49.922Z",
-      "generatedBy": "admin",
-      "rowCounts": {
-        "sales": 44471,
-        "collections": 5962,
-        "opening_balance": 887,
-        "tod_master": 26,
-        "customer_master": 1917
-      },
-      "sizeBytes": 5044067,
-      "rawBytes": 96445392,
       "compressed": true
     }
   ]
