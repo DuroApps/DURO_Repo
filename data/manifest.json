@@ -1,20 +1,35 @@
 {
   "schema": "duroply.manifest.v1",
   "latest": "data/snapshot.json.gz",
-  "latestArchive": "data/history/2026-12-04T04-01-38Z.json.gz",
-  "generatedAt": "2026-12-04T04:01:38.098Z",
+  "latestArchive": "data/history/2026-12-05T03-58-03Z.json.gz",
+  "generatedAt": "2026-12-05T03:58:03.721Z",
   "generatedBy": "admin",
   "rowCounts": {
-    "sales": 52955,
-    "collections": 7104,
+    "sales": 53178,
+    "collections": 7141,
     "opening_balance": 887,
     "tod_master": 26,
-    "customer_master": 1964
+    "customer_master": 1965
   },
-  "sizeBytes": 6011102,
-  "rawBytes": 114748406,
+  "sizeBytes": 6035350,
+  "rawBytes": 115232112,
   "compressed": true,
   "history": [
+    {
+      "path": "data/history/2026-12-05T03-58-03Z.json.gz",
+      "generatedAt": "2026-12-05T03:58:03.721Z",
+      "generatedBy": "admin",
+      "rowCounts": {
+        "sales": 53178,
+        "collections": 7141,
+        "opening_balance": 887,
+        "tod_master": 26,
+        "customer_master": 1965
+      },
+      "sizeBytes": 6035350,
+      "rawBytes": 115232112,
+      "compressed": true
+    },
     {
       "path": "data/history/2026-12-04T04-01-38Z.json.gz",
       "generatedAt": "2026-12-04T04:01:38.098Z",
@@ -898,21 +913,6 @@
       },
       "sizeBytes": 5074067,
       "rawBytes": 97021518,
-      "compressed": true
-    },
-    {
-      "path": "data/history/2026-10-22T07-16-16Z.json.gz",
-      "generatedAt": "2026-10-22T07:16:16.826Z",
-      "generatedBy": "admin",
-      "rowCounts": {
-        "sales": 44471,
-        "collections": 5962,
-        "opening_balance": 887,
-        "tod_master": 26,
-        "customer_master": 1918
-      },
-      "sizeBytes": 5048974,
-      "rawBytes": 98758176,
       "compressed": true
     }
   ]
